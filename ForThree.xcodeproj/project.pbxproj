@@ -1,0 +1,497 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A051F948B5E744BFAB9C2A11 /* ForThreeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 638EC58CFD054A20A821D3F2 /* ForThreeApp.swift */; };
+		1A7BA3B6DDF54D538E0F0F40 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71C9C6EF06C143B7ACD8EEE3 /* Colors.swift */; };
+		C27DF0F208904F54B4172C43 /* DayEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43D66B8C856941B0A3DEAF7D /* DayEntry.swift */; };
+		D27FE477E58A45D785046D5C /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF95669CB5048879C5090ED /* Enums.swift */; };
+		F3935418164244BA85C9CFDD /* RuralPlace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FC66F5F5DBB46FD8CFC373D /* RuralPlace.swift */; };
+		BCEF241FF08D434481079BBD /* TaskItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BA6BA8FA0D040B8A155575C /* TaskItem.swift */; };
+		681DC5CD8A6B48F2A8DEC3BF /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4FAACD965B449ED9D56D4D7 /* UserProfile.swift */; };
+		45D9CD7A5D804D888265674A /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C69720F7EF6E4F448DAD393A /* NotificationManager.swift */; };
+		7E2D8AA53A5946AF9444B12B /* SampleDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E289E970B7140A59E8D49A4 /* SampleDataService.swift */; };
+		E7EB26CEF27D4D73B5F4A0F5 /* ExploreViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F03B7E16A0C48E78268F9F0 /* ExploreViewModel.swift */; };
+		FA87DBF736DF41BDB5415100 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79DF72A51A52499E8B2B69E9 /* HomeViewModel.swift */; };
+		31F9B389C0EB4DEFA56FD0B7 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D8979853D7B4001B0D301FF /* ProfileViewModel.swift */; };
+		E36CFE1C7D414ED0AE783E3D /* ScheduleViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D71388D2CF5941AE9E37DB5B /* ScheduleViewModel.swift */; };
+		7078AAF7B39D4AFCA13C6B07 /* TaskViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9A486106A6541D6A4FC0C4D /* TaskViewModel.swift */; };
+		47980916268F4787A72FBEB4 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EE62B959D724A739A897CED /* EmptyStateView.swift */; };
+		1E1E278384674FEB8415F949 /* ExploreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CD7C5A566D448339F0BF7FE /* ExploreView.swift */; };
+		2E39A85CE35A45D1A507E45A /* PlaceCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0770A16685534894AAEA13FB /* PlaceCard.swift */; };
+		3F52385EDCBC479EA40B54E6 /* PlaceDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD452D7A593B4305A5E0ABAB /* PlaceDetailView.swift */; };
+		BC8F2A423006402D8718D7C4 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 877F5A624E9248D48B17D70C /* HomeView.swift */; };
+		54F7726F194F4AC284B84E0C /* ModeStatusBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21058F6C4DF04DC09F85A45B /* ModeStatusBanner.swift */; };
+		E07BECCF33E447FFA4D3AB45 /* WeeklyCalendarStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6576D38C82844F286CC0707 /* WeeklyCalendarStrip.swift */; };
+		DC068E712D1E42E684A41467 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03E72306DD4749159F53EA5E /* MainTabView.swift */; };
+		E5849A9FB37540E4946D96A3 /* OnboardingIntroView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F04DDB1D220E4CC384CF19EC /* OnboardingIntroView.swift */; };
+		0F1E5DEDCA794B04A8E29C2D /* SetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 265AEDB31FBC42AA9953B9D8 /* SetupView.swift */; };
+		6A519D20EC99411687C161EC /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDF8650992E64442B79C4445 /* WelcomeView.swift */; };
+		828E794F86DD460A9C4FF69C /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 572CD9D7E3344866A8D4184A /* ProfileView.swift */; };
+		40020D459DAD452D9140FB6A /* DayCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AAAD23487DB4CB888CB15BC /* DayCard.swift */; };
+		F251D4E1F7374ED48735855E /* DayDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6AC7693DE4F4D8B9458626F /* DayDetailSheet.swift */; };
+		AB5AB9A0F5674D4BBE3BA19D /* MonthlyCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8755D66494F54D3A93D2014B /* MonthlyCalendarView.swift */; };
+		AD1CA669C58A4A4AAA42A5A2 /* ScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDA4FFD22F54403A829410FF /* ScheduleView.swift */; };
+		4D6F3B645630412681847FDF /* AddTaskSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2856B36E39CA4C638E23EC9E /* AddTaskSheet.swift */; };
+		D7A236C7942F4D408AEDD886 /* TaskRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBA6FC80E74144BC98F24E86 /* TaskRow.swift */; };
+		EE0291DE32DF450194F889FA /* TaskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D339D13E3E434F4DB07A8B97 /* TaskView.swift */; };
+		D752E02EDEBD42649A95C31F /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 846EC49C436245E994235BA2 /* Kingfisher */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		638EC58CFD054A20A821D3F2 /* ForThreeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForThreeApp.swift; sourceTree = "<group>"; };
+		71C9C6EF06C143B7ACD8EEE3 /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
+		43D66B8C856941B0A3DEAF7D /* DayEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayEntry.swift; sourceTree = "<group>"; };
+		4FF95669CB5048879C5090ED /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
+		3FC66F5F5DBB46FD8CFC373D /* RuralPlace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuralPlace.swift; sourceTree = "<group>"; };
+		8BA6BA8FA0D040B8A155575C /* TaskItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskItem.swift; sourceTree = "<group>"; };
+		F4FAACD965B449ED9D56D4D7 /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		C69720F7EF6E4F448DAD393A /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		9E289E970B7140A59E8D49A4 /* SampleDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleDataService.swift; sourceTree = "<group>"; };
+		0F03B7E16A0C48E78268F9F0 /* ExploreViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreViewModel.swift; sourceTree = "<group>"; };
+		79DF72A51A52499E8B2B69E9 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		7D8979853D7B4001B0D301FF /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		D71388D2CF5941AE9E37DB5B /* ScheduleViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleViewModel.swift; sourceTree = "<group>"; };
+		C9A486106A6541D6A4FC0C4D /* TaskViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskViewModel.swift; sourceTree = "<group>"; };
+		2EE62B959D724A739A897CED /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		8CD7C5A566D448339F0BF7FE /* ExploreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreView.swift; sourceTree = "<group>"; };
+		0770A16685534894AAEA13FB /* PlaceCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceCard.swift; sourceTree = "<group>"; };
+		CD452D7A593B4305A5E0ABAB /* PlaceDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceDetailView.swift; sourceTree = "<group>"; };
+		877F5A624E9248D48B17D70C /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		21058F6C4DF04DC09F85A45B /* ModeStatusBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeStatusBanner.swift; sourceTree = "<group>"; };
+		E6576D38C82844F286CC0707 /* WeeklyCalendarStrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeeklyCalendarStrip.swift; sourceTree = "<group>"; };
+		03E72306DD4749159F53EA5E /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		F04DDB1D220E4CC384CF19EC /* OnboardingIntroView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingIntroView.swift; sourceTree = "<group>"; };
+		265AEDB31FBC42AA9953B9D8 /* SetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupView.swift; sourceTree = "<group>"; };
+		FDF8650992E64442B79C4445 /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		572CD9D7E3344866A8D4184A /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		1AAAD23487DB4CB888CB15BC /* DayCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayCard.swift; sourceTree = "<group>"; };
+		A6AC7693DE4F4D8B9458626F /* DayDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayDetailSheet.swift; sourceTree = "<group>"; };
+		8755D66494F54D3A93D2014B /* MonthlyCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthlyCalendarView.swift; sourceTree = "<group>"; };
+		DDA4FFD22F54403A829410FF /* ScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleView.swift; sourceTree = "<group>"; };
+		2856B36E39CA4C638E23EC9E /* AddTaskSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTaskSheet.swift; sourceTree = "<group>"; };
+		EBA6FC80E74144BC98F24E86 /* TaskRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskRow.swift; sourceTree = "<group>"; };
+		D339D13E3E434F4DB07A8B97 /* TaskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskView.swift; sourceTree = "<group>"; };
+		0AE51AE498674F2BB14DA18C /* ForThree.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ForThree.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69D1C47D41A84D9197CA7E50 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D752E02EDEBD42649A95C31F /* Kingfisher in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		575C3C1C3D1D42F78C072848 = {
+			isa = PBXGroup;
+			children = (
+				D57D391CBAB54BE3BE9743D8 /* ForThree */,
+				FA1EE615126045D2B87F1B6D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FA1EE615126045D2B87F1B6D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0AE51AE498674F2BB14DA18C /* ForThree.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D57D391CBAB54BE3BE9743D8 /* ForThree */ = {
+			isa = PBXGroup;
+			children = (
+				638EC58CFD054A20A821D3F2 /* ForThreeApp.swift */,
+				6B611B0944A94716ABC64478 /* Design */,
+				AE09AEE84ADB474F8BA33AF2 /* Models */,
+				9A948144A7D04791BC9A73D6 /* Services */,
+				C4418D7FA46C494F841B84C2 /* ViewModels */,
+				4D033E77322F4F3CB14BBD3C /* Views */,
+			);
+			path = ForThree;
+			sourceTree = "<group>";
+		};
+		6B611B0944A94716ABC64478 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				71C9C6EF06C143B7ACD8EEE3 /* Colors.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		AE09AEE84ADB474F8BA33AF2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				43D66B8C856941B0A3DEAF7D /* DayEntry.swift */,
+				4FF95669CB5048879C5090ED /* Enums.swift */,
+				3FC66F5F5DBB46FD8CFC373D /* RuralPlace.swift */,
+				8BA6BA8FA0D040B8A155575C /* TaskItem.swift */,
+				F4FAACD965B449ED9D56D4D7 /* UserProfile.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		9A948144A7D04791BC9A73D6 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C69720F7EF6E4F448DAD393A /* NotificationManager.swift */,
+				9E289E970B7140A59E8D49A4 /* SampleDataService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		C4418D7FA46C494F841B84C2 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				0F03B7E16A0C48E78268F9F0 /* ExploreViewModel.swift */,
+				79DF72A51A52499E8B2B69E9 /* HomeViewModel.swift */,
+				7D8979853D7B4001B0D301FF /* ProfileViewModel.swift */,
+				D71388D2CF5941AE9E37DB5B /* ScheduleViewModel.swift */,
+				C9A486106A6541D6A4FC0C4D /* TaskViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		4D033E77322F4F3CB14BBD3C /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EF3253B051AA401DB472B713 /* Components */,
+				720C87843AFA44E19FE03472 /* Explore */,
+				AB8919B2A17D4B98BB1B04D9 /* Home */,
+				A20D652BD08E4FDD91D2D133 /* Main */,
+				D32EFB7347DA42128BE5BF69 /* Onboarding */,
+				7952A23DB7A248A0B0FE8700 /* Profile */,
+				D7D71CB43E444BB596DAD903 /* Schedule */,
+				29137D36AB9A43139CFEF12D /* Task */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		EF3253B051AA401DB472B713 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				2EE62B959D724A739A897CED /* EmptyStateView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		720C87843AFA44E19FE03472 /* Explore */ = {
+			isa = PBXGroup;
+			children = (
+				8CD7C5A566D448339F0BF7FE /* ExploreView.swift */,
+				0770A16685534894AAEA13FB /* PlaceCard.swift */,
+				CD452D7A593B4305A5E0ABAB /* PlaceDetailView.swift */,
+			);
+			path = Explore;
+			sourceTree = "<group>";
+		};
+		AB8919B2A17D4B98BB1B04D9 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				877F5A624E9248D48B17D70C /* HomeView.swift */,
+				21058F6C4DF04DC09F85A45B /* ModeStatusBanner.swift */,
+				E6576D38C82844F286CC0707 /* WeeklyCalendarStrip.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		A20D652BD08E4FDD91D2D133 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				03E72306DD4749159F53EA5E /* MainTabView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		D32EFB7347DA42128BE5BF69 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				F04DDB1D220E4CC384CF19EC /* OnboardingIntroView.swift */,
+				265AEDB31FBC42AA9953B9D8 /* SetupView.swift */,
+				FDF8650992E64442B79C4445 /* WelcomeView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		7952A23DB7A248A0B0FE8700 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				572CD9D7E3344866A8D4184A /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		D7D71CB43E444BB596DAD903 /* Schedule */ = {
+			isa = PBXGroup;
+			children = (
+				1AAAD23487DB4CB888CB15BC /* DayCard.swift */,
+				A6AC7693DE4F4D8B9458626F /* DayDetailSheet.swift */,
+				8755D66494F54D3A93D2014B /* MonthlyCalendarView.swift */,
+				DDA4FFD22F54403A829410FF /* ScheduleView.swift */,
+			);
+			path = Schedule;
+			sourceTree = "<group>";
+		};
+		29137D36AB9A43139CFEF12D /* Task */ = {
+			isa = PBXGroup;
+			children = (
+				2856B36E39CA4C638E23EC9E /* AddTaskSheet.swift */,
+				EBA6FC80E74144BC98F24E86 /* TaskRow.swift */,
+				D339D13E3E434F4DB07A8B97 /* TaskView.swift */,
+			);
+			path = Task;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EF02CAB545CF4801993D6223 /* ForThree */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BA26622BCDC944E9B5FC3CF2;
+			buildPhases = (
+				603EA3976B844C77B76B4C40 /* Sources */,
+				69D1C47D41A84D9197CA7E50 /* Frameworks */,
+				D6B3688C9B6644619DC7B58B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ForThree;
+			packageProductDependencies = (
+				846EC49C436245E994235BA2 /* Kingfisher */,
+			);
+			productName = ForThree;
+			productReference = 0AE51AE498674F2BB14DA18C /* ForThree.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8FAB4ED27655410BAF78EEB0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+			};
+			buildConfigurationList = 8C758DFC30DF4DAEA9BC041F;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = ko;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ko,
+				Base,
+			);
+			mainGroup = 575C3C1C3D1D42F78C072848;
+			packageReferences = (
+				24AD1766887D47A783CFA683 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
+			productRefGroup = FA1EE615126045D2B87F1B6D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EF02CAB545CF4801993D6223 /* ForThree */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D6B3688C9B6644619DC7B58B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		603EA3976B844C77B76B4C40 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A051F948B5E744BFAB9C2A11 /* ForThreeApp.swift in Sources */,
+				1A7BA3B6DDF54D538E0F0F40 /* Colors.swift in Sources */,
+				C27DF0F208904F54B4172C43 /* DayEntry.swift in Sources */,
+				D27FE477E58A45D785046D5C /* Enums.swift in Sources */,
+				F3935418164244BA85C9CFDD /* RuralPlace.swift in Sources */,
+				BCEF241FF08D434481079BBD /* TaskItem.swift in Sources */,
+				681DC5CD8A6B48F2A8DEC3BF /* UserProfile.swift in Sources */,
+				45D9CD7A5D804D888265674A /* NotificationManager.swift in Sources */,
+				7E2D8AA53A5946AF9444B12B /* SampleDataService.swift in Sources */,
+				E7EB26CEF27D4D73B5F4A0F5 /* ExploreViewModel.swift in Sources */,
+				FA87DBF736DF41BDB5415100 /* HomeViewModel.swift in Sources */,
+				31F9B389C0EB4DEFA56FD0B7 /* ProfileViewModel.swift in Sources */,
+				E36CFE1C7D414ED0AE783E3D /* ScheduleViewModel.swift in Sources */,
+				7078AAF7B39D4AFCA13C6B07 /* TaskViewModel.swift in Sources */,
+				47980916268F4787A72FBEB4 /* EmptyStateView.swift in Sources */,
+				1E1E278384674FEB8415F949 /* ExploreView.swift in Sources */,
+				2E39A85CE35A45D1A507E45A /* PlaceCard.swift in Sources */,
+				3F52385EDCBC479EA40B54E6 /* PlaceDetailView.swift in Sources */,
+				BC8F2A423006402D8718D7C4 /* HomeView.swift in Sources */,
+				54F7726F194F4AC284B84E0C /* ModeStatusBanner.swift in Sources */,
+				E07BECCF33E447FFA4D3AB45 /* WeeklyCalendarStrip.swift in Sources */,
+				DC068E712D1E42E684A41467 /* MainTabView.swift in Sources */,
+				E5849A9FB37540E4946D96A3 /* OnboardingIntroView.swift in Sources */,
+				0F1E5DEDCA794B04A8E29C2D /* SetupView.swift in Sources */,
+				6A519D20EC99411687C161EC /* WelcomeView.swift in Sources */,
+				828E794F86DD460A9C4FF69C /* ProfileView.swift in Sources */,
+				40020D459DAD452D9140FB6A /* DayCard.swift in Sources */,
+				F251D4E1F7374ED48735855E /* DayDetailSheet.swift in Sources */,
+				AB5AB9A0F5674D4BBE3BA19D /* MonthlyCalendarView.swift in Sources */,
+				AD1CA669C58A4A4AAA42A5A2 /* ScheduleView.swift in Sources */,
+				4D6F3B645630412681847FDF /* AddTaskSheet.swift in Sources */,
+				D7A236C7942F4D408AEDD886 /* TaskRow.swift in Sources */,
+				EE0291DE32DF450194F889FA /* TaskView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D81922EFA5074D579A6C6099 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4B7B39B4F2EF45489C530F19 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4349AA548D2048FFA8F6E4BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ForThree;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "근처 농촌 장소 추천에 사용됩니다";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.forthree.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CFB9970B7E534130A65F3391 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ForThree;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "근처 농촌 장소 추천에 사용됩니다";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.forthree.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8C758DFC30DF4DAEA9BC041F /* Build configuration list for PBXProject "ForThree" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D81922EFA5074D579A6C6099 /* Debug */,
+				4B7B39B4F2EF45489C530F19 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BA26622BCDC944E9B5FC3CF2 /* Build configuration list for PBXNativeTarget "ForThree" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4349AA548D2048FFA8F6E4BD /* Debug */,
+				CFB9970B7E534130A65F3391 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		24AD1766887D47A783CFA683 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		846EC49C436245E994235BA2 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 24AD1766887D47A783CFA683 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = 8FAB4ED27655410BAF78EEB0 /* Project object */;
+}

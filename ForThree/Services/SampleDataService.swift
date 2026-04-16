@@ -1,0 +1,203 @@
+import Foundation
+import SwiftData
+
+struct SampleDataService {
+    static func insertSamplePlaces(into context: ModelContext) {
+        let places = [
+            RuralPlace(
+                name: "평창 노마드 코워킹",
+                category: .coworking,
+                address: "강원도 평창군 봉평면 이효석길 12",
+                latitude: 37.3947,
+                longitude: 128.3955,
+                hasWifi: true,
+                wifiSpeedMbps: 100,
+                hasPowerOutlet: true,
+                isQuiet: true,
+                hasParking: true,
+                priceRange: .mid,
+                rating: 4.5,
+                reviewCount: 42,
+                distanceFromCityKm: 180
+            ),
+            RuralPlace(
+                name: "태안 해변 게스트하우스",
+                category: .accommodation,
+                address: "충남 태안군 안면읍 꽃지해안로 200",
+                latitude: 36.4096,
+                longitude: 126.3711,
+                hasWifi: true,
+                wifiSpeedMbps: 50,
+                hasPowerOutlet: true,
+                isQuiet: true,
+                hasParking: true,
+                priceRange: .mid,
+                rating: 4.3,
+                reviewCount: 78,
+                distanceFromCityKm: 150
+            ),
+            RuralPlace(
+                name: "전주 한옥 카페 '느린걸음'",
+                category: .cafe,
+                address: "전북 전주시 완산구 한옥마을길 45",
+                latitude: 35.8159,
+                longitude: 127.1530,
+                hasWifi: true,
+                wifiSpeedMbps: 80,
+                hasPowerOutlet: true,
+                isQuiet: false,
+                hasParking: false,
+                priceRange: .low,
+                rating: 4.7,
+                reviewCount: 156,
+                distanceFromCityKm: 230
+            ),
+            RuralPlace(
+                name: "하동 녹차밭 카페",
+                category: .cafe,
+                address: "경남 하동군 화개면 쌍계로 571",
+                latitude: 35.2569,
+                longitude: 127.6249,
+                hasWifi: true,
+                wifiSpeedMbps: 30,
+                hasPowerOutlet: true,
+                isQuiet: true,
+                hasParking: true,
+                priceRange: .low,
+                rating: 4.6,
+                reviewCount: 89,
+                distanceFromCityKm: 320
+            ),
+            RuralPlace(
+                name: "제주 애월 코워킹 스페이스",
+                category: .coworking,
+                address: "제주도 제주시 애월읍 애월해안로 658",
+                latitude: 33.4625,
+                longitude: 126.3127,
+                hasWifi: true,
+                wifiSpeedMbps: 200,
+                hasPowerOutlet: true,
+                isQuiet: true,
+                hasParking: true,
+                priceRange: .mid,
+                rating: 4.8,
+                reviewCount: 210,
+                distanceFromCityKm: 450
+            ),
+            RuralPlace(
+                name: "양평 두물머리 캠핑장",
+                category: .camping,
+                address: "경기도 양평군 양서면 두물머리길 88",
+                latitude: 37.5318,
+                longitude: 127.3254,
+                hasWifi: false,
+                hasPowerOutlet: false,
+                isQuiet: true,
+                hasParking: true,
+                priceRange: .low,
+                rating: 4.2,
+                reviewCount: 63,
+                distanceFromCityKm: 60
+            ),
+            RuralPlace(
+                name: "보성 녹차밭 체험",
+                category: .experience,
+                address: "전남 보성군 보성읍 녹차로 775",
+                latitude: 34.7330,
+                longitude: 127.0799,
+                hasWifi: false,
+                hasPowerOutlet: false,
+                isQuiet: true,
+                hasParking: true,
+                priceRange: .low,
+                rating: 4.4,
+                reviewCount: 134,
+                distanceFromCityKm: 310
+            ),
+            RuralPlace(
+                name: "속초 해변 로컬 식당 '바다향'",
+                category: .restaurant,
+                address: "강원도 속초시 해오름로 188",
+                latitude: 38.2070,
+                longitude: 128.5918,
+                hasWifi: true,
+                wifiSpeedMbps: 50,
+                hasPowerOutlet: false,
+                isQuiet: false,
+                hasParking: true,
+                priceRange: .mid,
+                rating: 4.5,
+                reviewCount: 201,
+                distanceFromCityKm: 210
+            ),
+            RuralPlace(
+                name: "담양 대나무숲 숙소",
+                category: .accommodation,
+                address: "전남 담양군 담양읍 죽녹원로 119",
+                latitude: 35.3224,
+                longitude: 126.9815,
+                hasWifi: true,
+                wifiSpeedMbps: 60,
+                hasPowerOutlet: true,
+                isQuiet: true,
+                hasParking: true,
+                priceRange: .high,
+                rating: 4.9,
+                reviewCount: 47,
+                distanceFromCityKm: 280
+            ),
+            RuralPlace(
+                name: "강릉 경포 코워킹 카페",
+                category: .coworking,
+                address: "강원도 강릉시 경포로 437",
+                latitude: 37.7953,
+                longitude: 128.9110,
+                hasWifi: true,
+                wifiSpeedMbps: 150,
+                hasPowerOutlet: true,
+                isQuiet: true,
+                hasParking: true,
+                priceRange: .mid,
+                rating: 4.6,
+                reviewCount: 95,
+                distanceFromCityKm: 230
+            ),
+            RuralPlace(
+                name: "순천 정원 체험장",
+                category: .experience,
+                address: "전남 순천시 국가정원1호길 47",
+                latitude: 34.9506,
+                longitude: 127.4872,
+                hasWifi: true,
+                wifiSpeedMbps: 40,
+                hasPowerOutlet: false,
+                isQuiet: true,
+                hasParking: true,
+                priceRange: .low,
+                rating: 4.3,
+                reviewCount: 112,
+                distanceFromCityKm: 340
+            ),
+            RuralPlace(
+                name: "가평 자라섬 캠핑장",
+                category: .camping,
+                address: "경기도 가평군 가평읍 달전리 1-1",
+                latitude: 37.8116,
+                longitude: 127.5122,
+                hasWifi: false,
+                hasPowerOutlet: false,
+                isQuiet: true,
+                hasParking: true,
+                priceRange: .low,
+                rating: 4.1,
+                reviewCount: 88,
+                distanceFromCityKm: 70
+            )
+        ]
+
+        for place in places {
+            context.insert(place)
+        }
+        try? context.save()
+    }
+}
